@@ -7,7 +7,7 @@
 
 An NPN transistor, commanded by the Arduino, switches a resistive load on the Li-ion battery. The resistive load was first set to 100 Ohms in order to discharge the 1500 mAh battery of my smartphone in about 48 hours, i.e. the autonomy of the smartphone. It came that such a duration was not handy. I then reduced the resistor to 38 Ohms (100 Ohms and 56 Ohms in parallel, plus 2 ohms to account for transistor Vce resistor). This corresponds to an about 100mA current that discharges the 1500mAh battery in about 15h.
 ## Wiring
-The componants were assembles on a perf-board:
+The componants were assembled on a perf-board:
 
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/BatCapMeas/master/Wiki%20illustrations/BCM_Brd.jpg" width="500">
