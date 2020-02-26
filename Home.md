@@ -25,7 +25,7 @@ On the other side of the perf-board, one can see the protuding pogo contacts:
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/BatCapMeas/master/Wiki%20illustrations/BCM_pogoContacts.jpg" width="300">
 </p>
 
-The operation of this capacity-meter requires to begin the measurement process with a fully-charged battery. In order to avoid to install/remove in the smartphone, an adapter to a 18450 battery form factor was tinkered. This permits to charge the battery with a standalone Li-ion charger that I had in my drawers:
+The operation of this capacity-meter requires to begin the measurement process with a fully-charged battery. In order to avoid to install/remove it in the smartphone, an adapter to a 18450 battery form factor was tinkered. This permits to charge the battery with a standalone Li-ion charger that I had in my drawers:
 
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/BatCapMeas/master/Wiki%20illustrations/18450_adapter.jpg" width="500">
