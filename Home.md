@@ -33,7 +33,7 @@ The operation of this capacity-meter requires to begin the measurement process w
 
 ## Complete setup
 
-Eventualy, the complete device look like this:
+Eventualy, the complete device looks like this:
 
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/BatCapMeas/master/Wiki%20illustrations/BCM_overallDevice.jpg"
